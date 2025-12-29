@@ -33,17 +33,17 @@ const Header: React.FC = () => {
       }`}
     >
       <div className="container-max">
-        <div className="flex items-center justify-between h-16 px-4 sm:px-6 lg:px-8">
-          {/* Logo */}
+        <div className="flex flex-col items-center py-8 px-4 sm:px-6 lg:px-8">
+          {/* Logo / Name */}
           <motion.div
             whileHover={{ scale: 1.05 }}
-            className="text-xl font-bold text-gray-900"
+            className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 text-center"
           >
             Aunsh Chaudhari
           </motion.div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden md:flex items-center justify-center space-x-8">
             {navItems.map((item) => (
               <motion.a
                 key={item.name}
@@ -56,9 +56,9 @@ const Header: React.FC = () => {
             ))}
           </nav>
 
-          {/* Mobile Menu Button */}
+          {/* Mobile Menu Button - Absolute positioned for centered name layout */}
           <button
-            className="md:hidden p-2"
+            className="md:hidden absolute top-8 right-4 p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? (

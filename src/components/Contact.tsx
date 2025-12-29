@@ -44,8 +44,8 @@ const Contact: React.FC = () => {
     {
       icon: <Mail className="w-6 h-6" />,
       title: 'Email',
-      value: 'chaudhari.au@northeastern.edu',
-      link: 'mailto:chaudhari.au@northeastern.edu'
+      value: 'aunsh04@gmail.com',
+      link: 'mailto:aunsh04@gmail.com'
     },
     {
       icon: <MapPin className="w-6 h-6" />,
@@ -151,31 +151,6 @@ const Contact: React.FC = () => {
                   </motion.a>
                 ))}
               </div>
-            </div>
-
-            {/* Additional Info */}
-            <div className="mt-8 p-6 bg-gray-50 rounded-xl">
-              <h4 className="font-semibold text-gray-900 mb-3">
-                What I'm Looking For
-              </h4>
-              <ul className="space-y-2 text-gray-600 text-sm">
-                <li className="flex items-start gap-2">
-                  <div className="w-1.5 h-1.5 bg-primary-600 rounded-full mt-2 flex-shrink-0"></div>
-                  <span>Product management opportunities in observability, cloud, or enterprise software</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1.5 h-1.5 bg-primary-600 rounded-full mt-2 flex-shrink-0"></div>
-                  <span>Speaking opportunities at industry conferences and events</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1.5 h-1.5 bg-primary-600 rounded-full mt-2 flex-shrink-0"></div>
-                  <span>Mentoring Product Managers and sharing knowledge</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <div className="w-1.5 h-1.5 bg-primary-600 rounded-full mt-2 flex-shrink-0"></div>
-                  <span>Collaboration on open source projects and innovation</span>
-                </li>
-              </ul>
             </div>
           </motion.div>
 

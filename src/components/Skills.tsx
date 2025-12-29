@@ -112,44 +112,6 @@ const Skills: React.FC = () => {
             </motion.div>
           ))}
         </div>
-
-        {/* Additional Skills Section */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true }}
-          className="mt-16 bg-gray-50 rounded-xl p-8"
-        >
-          <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">
-            Additional Competencies
-          </h3>
-          
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            {[
-              'Patent Co-Invention',
-              'Conference Speaking',
-              'Open Source Contribution',
-              'Feature Flag Implementation',
-              'Cost Optimization',
-              'Data Migration',
-              'Federal Compliance',
-              'Partnership Management'
-            ].map((skill, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.4, delay: index * 0.05 }}
-                viewport={{ once: true }}
-                className="flex items-center space-x-2"
-              >
-                <div className="w-2 h-2 bg-primary-600 rounded-full"></div>
-                <span className="text-gray-700 text-sm">{skill}</span>
-              </motion.div>
-            ))}
-          </div>
-        </motion.div>
       </div>
     </section>
   );

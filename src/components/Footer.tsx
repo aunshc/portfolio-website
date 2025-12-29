@@ -31,7 +31,7 @@ const Footer: React.FC = () => {
     },
     {
       name: 'Email',
-      href: 'mailto:chaudhari.au@northeastern.edu',
+      href: 'mailto:aunsh04@gmail.com',
       icon: <Mail className="w-5 h-5" />
     }
   ];
@@ -52,8 +52,7 @@ const Footer: React.FC = () => {
               Aunsh Chaudhari
             </h3>
             <p className="text-gray-400 mb-6 max-w-md">
-              Senior Product Manager at Splunk with over 6 years of experience combining strong software engineering 
-              background with product strategy expertise. Passionate about building products that drive impact.
+              Product Manager with a strong Software Engineering background, focused on delivering impactful solutions that are simple, reliable, and easy to adopt.
             </p>
             <div className="flex space-x-4">
               {socialLinks.map((social, index) => (
@@ -73,6 +72,22 @@ const Footer: React.FC = () => {
                   {social.icon}
                 </motion.a>
               ))}
+              <motion.a
+                href="https://medium.com/@aunsh04"
+                target="_blank"
+                rel="noopener noreferrer"
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                whileHover={{ scale: 1.1, y: -2 }}
+                transition={{ duration: 0.3, delay: 0.4 }}
+                viewport={{ once: true }}
+                className="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-all duration-200"
+                aria-label="Medium"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
+                  <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42zM24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75c.66 0 1.19 2.58 1.19 5.75z" />
+                </svg>
+              </motion.a>
             </div>
           </motion.div>
 
@@ -115,10 +130,10 @@ const Footer: React.FC = () => {
             <div className="space-y-2 text-gray-400">
               <p>California, USA</p>
               <a
-                href="mailto:chaudhari.au@northeastern.edu"
+                href="mailto:aunsh04@gmail.com"
                 className="hover:text-white transition-colors duration-200"
               >
-                chaudhari.au@northeastern.edu
+                aunsh04@gmail.com
               </a>
             </div>
           </motion.div>
